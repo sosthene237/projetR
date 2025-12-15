@@ -1,0 +1,15 @@
+Package: optElmore
+Type: Package
+Title: Elmore Delay Analysis and Optimization for RC Trees
+Version: 0.1.0
+Authors@R: person(given = "Franky", family = "TCHAKOENG", role = c("aut", "cre"), email = "frankytchakoeng@gmail.com")
+Description: Compute Elmore delays on RC trees, optimize buffer insertion using a Van Ginneken style DP
+    algorithm for general trees, and visualize optimized trees. Intended as a development / teaching
+    package for delay estimation and simple optimization in VLSI interconnects.
+Depends: R (>= 4.0.0)
+Imports: igraph, utils
+Suggests: testthat
+License: MIT + file LICENSE
+Encoding: UTF-8
+LazyData: true
+RoxygenNote: 7.3.3
